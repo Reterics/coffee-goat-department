@@ -11,7 +11,7 @@ import {
 } from '@ionic/react';
 import { IonReactRouter } from '@ionic/react-router';
 import {images, square, triangle} from 'ionicons/icons';
-import Tab1 from './pages/Tab1';
+import HomeComponent from './pages/HomeComponent';
 import ImageEditorComponent from './pages/ImageEditorComponent';
 import GalleryComponent from './pages/GalleryComponent';
 
@@ -46,7 +46,7 @@ const App: React.FC = () => {
           <IonTabs>
             <IonRouterOutlet>
               <Route path="/home">
-                <Tab1/>
+                <HomeComponent/>
               </Route>
               <Route path="/editor">
                 <ImageEditorComponent galleryReload={loadSaved} exportImage={exportImage}/>
@@ -55,7 +55,7 @@ const App: React.FC = () => {
                 <GalleryComponent gallery={gallery} loadSaved={loadSaved}/>
               </Route>
               <Route exact path="/">
-                <Redirect to="/tab1"/>
+                <Redirect to="/home"/>
               </Route>
             </IonRouterOutlet>
             <IonTabBar slot="bottom">

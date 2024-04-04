@@ -9,7 +9,7 @@ import React, {useEffect, useState} from "react";
 import {
     addOutline, appsOutline, cameraOutline, caretDown, caretUp, closeOutline,
     ellipsisHorizontalOutline, imageOutline,
-    layersOutline,
+    layersOutline, moveOutline,
     pencil,
     removeOutline,
     returnUpBackOutline,
@@ -222,7 +222,7 @@ const ImageEditorComponent = ({galleryReload, exportImage}: {galleryReload:Funct
               {
                   mode === 'drag' ?
                       <IonIcon size="small" icon={pencil}> </IonIcon>
-                      : <IonIcon size="small" icon={addOutline}> </IonIcon>
+                      : <IonIcon size="small" icon={moveOutline}> </IonIcon>
 
               }
           </SideButton>
